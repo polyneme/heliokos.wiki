@@ -8,7 +8,7 @@
     - concise (typically 1-2 sentences) free text to, within a concept scheme, (1) restrict or expand the application of a concept, (2) distinguish between concepts of overlapping meaning (the concepts involved may have reciprocal scope notes), or (3) to provide advice on concept usage. Supplies some, possibly partial, information about the intended meaning of a concept, especially as an indication of how the use of a concept is limited in indexing practice.
 
 ### Harmonizing (i.e., Combining) Concept Schemes
-- focus on mapping a "front-end" scheme (i.e., in search UI), i.e. a retrieval scheme, to a "back-end" scheme (i.e., tagged to the content), i.e. a tagging scheme.
+- focus on mapping a "front-end" scheme (i.e., in search UI -- a *retrieval* scheme), to a "back-end" scheme (i.e., tagged to the content -- a *tagging* scheme).
 - direction of information flow is from content to user, so mappings are from tagging (non-preferred/alternate) scheme to retrieval (preferred) scheme.
 - `skos:broadMatch` (i.e., upward posting)
 - `skos:exactMatch` and `skos:closeMatch`.
