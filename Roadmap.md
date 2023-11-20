@@ -10,8 +10,7 @@
 ### Harmonizing (i.e., Combining) Concept Schemes
 - focus on mapping a "back-end" scheme (i.e., tagged to the content -- a *tagging* scheme) to a "front-end" scheme (i.e., in search UI -- a *retrieval* scheme).
 - direction of information flow is from content to user, so mappings are from tagging (non-preferred/alternate) scheme to retrieval (preferred) scheme.
-- `skos:broadMatch` (i.e., upward posting)
-- `skos:exactMatch` and `skos:closeMatch`.
+- relations are `skos:broadMatch` (i.e., upward posting), `skos:exactMatch`, and `skos:closeMatch` ("fuzzy" match that may inform devaluation for search-result scoring).
 
 ### Import/Export Concept Schemes
 
