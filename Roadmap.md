@@ -1,4 +1,4 @@
-# Annotating Concepts within a Concept Scheme
+### Annotating Concepts within a Concept Scheme
 
 - change preferred label (`skos:prefLabel`)
     - - preferred labels are unique within a concept scheme
