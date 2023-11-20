@@ -5,4 +5,4 @@
 - manage (add/remove) alternative labels (`skos:altLabel`)
     - alternative labels are unique within a concept scheme
 - manage (add/remove) scope notes (`skos:scopeNote`)
-    - concise free text to, within a concept scheme, (1) restrict or expand the application of a concept, (2) distinguish between concepts of overlapping meaning (the concepts involved may have reciprocal scope notes), or (3) to provide advice on concept usage.
+    - concise free text to, within a concept scheme, (1) restrict or expand the application of a concept, (2) distinguish between concepts of overlapping meaning (the concepts involved may have reciprocal scope notes), or (3) to provide advice on concept usage. Supplies some, possibly partial, information about the intended meaning of a concept, especially as an indication of how the use of a concept is limited in indexing practice.
