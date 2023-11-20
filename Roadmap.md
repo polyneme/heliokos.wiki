@@ -13,4 +13,8 @@
 - `skos:broadMatch` (i.e., upward posting)
 - `skos:exactMatch` and `skos:closeMatch`.
 
+### Import/Export Concept Schemes
+
+- be able to import [SPASE](https://spase-group.org/data/model/index.html) scheme (has ~1000 concepts).
+    - not yet in needed format (i.e., .ttl file using heliokos' SKOS subset)
 
